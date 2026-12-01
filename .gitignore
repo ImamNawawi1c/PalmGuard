@@ -1,0 +1,17 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.idea/
+.vscode/
+
+# Dataset berukuran besar (157 MB) - lihat README untuk struktur & sumber dataset
+Dataset/
+
+# Arsip model 6 kelas lama (tetap tersimpan lokal)
+save_model/
+
+# Duplikat file panduan (versi PDF sudah disertakan)
+Panduan_Presentasi_PalmGuard.html
+Panduan_Presentasi_PalmGuard.md
